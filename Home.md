@@ -1,4 +1,4 @@
-Esercizio Hi Hello:
+## Esercizio Hi Hello:
 
 Ho creato tre classi chiamate Hi Hello e Say che estendevano la classe Thread.
 In tutte le tre classi ho creato un metodo run() che scriverà
@@ -12,7 +12,7 @@ si fa partire il metodo run con nomeOggetto.start(); che ti creerà un Thread,
 nel nostro caso ne farà tre uno per ogni oggetto.
 
 
-Esercizio conflitto tra Thread:
+## Esercizio conflitto tra Thread:
 
 Ho creato una classe Inc1000 che estende la classe Thread, creato una 
 variabile statica di classe chiamata count. Al suo interno c'è un metodo run() 
